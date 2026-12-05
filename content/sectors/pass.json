@@ -1,0 +1,14 @@
+
+    sector: 83,
+    planet: "erekir",
+    captureWave: 16,
+    research: {
+        parent: "onset",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "onset"
+            }
+        ]
+    },
+    difficulty: 2
