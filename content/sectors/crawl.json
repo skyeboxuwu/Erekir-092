@@ -1,0 +1,13 @@
+
+    sector: 8,
+    planet: "erekir",
+    research: {
+        parent: "atlas",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "atlas"
+            }
+        ]
+    },
+    difficulty: 4

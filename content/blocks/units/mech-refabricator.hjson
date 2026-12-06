@@ -1,0 +1,9 @@
+research: {
+  parent: "tank-refabricator",
+  objectives: [
+    {
+      type: OnSector
+      preset: "crawl"
+    }
+  ]
+}

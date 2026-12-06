@@ -1,3 +1,16 @@
 
     sector: 31
     planet: erekir
+    research: {
+        parent: "atlas",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "crawl"
+            }
+            {
+                type: "SectorComplete",
+                preset: "atlas"
+            }
+        ]
+    }
