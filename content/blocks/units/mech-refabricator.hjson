@@ -1,9 +1,9 @@
-research: {
-  parent: "tank-refabricator",
-  objectives: [
-    {
-      type: OnSector
-      preset: "burrow"
-    }
-  ]
-}
+//research: {
+  //parent: "tank-refabricator",
+  //objectives: [
+    //{
+      //type: OnSector
+      //preset: "burrow"
+    //}
+  //]
+//}

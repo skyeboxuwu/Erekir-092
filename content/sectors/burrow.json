@@ -1,5 +1,5 @@
 
-    sector: 8,
+    sector: 74,
     planet: "erekir",
     research: {
         parent: "atlas",

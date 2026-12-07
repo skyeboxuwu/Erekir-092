@@ -1,0 +1,14 @@
+
+    sector: 39,
+    planet: "erekir",
+    captureWave: 26,
+    research: {
+        parent: "caldera-erekir",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "caldera-erekir"
+            }
+        ]
+    },
+    difficulty: 6

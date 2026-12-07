@@ -2,13 +2,17 @@
   "displayName": "[[]#a27ce5]Erekir-092[[]]",
   "name": "erekir092",
   "author": "[[]#D0FFD0]sky[[]][[]#B5FDE8]eb[[]][[]#99FAFF]ox[[]]"
-  "subtitle": "v0.1 (20/92)"
+  "subtitle": "v0.2 (27/92)"
   "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable
 
 [[]#ff0000]!!MOD STILL WORK IN PROGRESS!![[]]
 [[]#ffd37f]More sectors will be coming soon
-20/92 (3/75 maps complete)[[]]"
-  "version": "0.1",
+27/92 (10/75 maps complete)[[]]"
+
+[[]#808080]Map credits:
+olek - Rampart
+Comi - Blast
+  "version": "0.2",
   "minGameVersion": "159"
   "hidden": true
 }
