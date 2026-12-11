@@ -1,0 +1,14 @@
+
+    sector: 14,
+    planet: "erekir",
+    captureWave: 31,
+    research: {
+        parent: "marsh",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "marsh"
+            }
+        ]
+    },
+    difficulty: 5
