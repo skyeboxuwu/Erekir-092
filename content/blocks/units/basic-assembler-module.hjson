@@ -1,0 +1,15 @@
+research: {
+  parent: "tank-assembler",
+  requirements: [
+    thorium/7900
+    silicon/10000
+    oxide/2100
+    carbide/1000
+  ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: crossroads
+    }
+  ]
+}

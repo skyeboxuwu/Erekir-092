@@ -2,6 +2,7 @@
     sector: 83,
     planet: "erekir",
     captureWave: 16,
+    attackAfterWaves: true,
     research: {
         parent: "onset",
         objectives: [

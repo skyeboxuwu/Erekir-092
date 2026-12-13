@@ -1,3 +1,16 @@
 
     sector: 64
     planet: erekir
+     research: {
+        parent: caldera-erekir
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "caldera-erekir"
+            }
+            {
+                type: "SectorComplete",
+                preset: "peaks"
+            }
+        ]
+    }

@@ -1,3 +1,12 @@
 
     sector: 11
     planet: erekir
+    research: {
+        parent: crossroads
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "crossroads"
+            }
+        ]
+    }
