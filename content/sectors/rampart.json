@@ -1,0 +1,15 @@
+
+    sector: 3,
+    planet: "erekir",
+    research: {
+        parent: "onset",
+        objectives: [
+        "tank-refabricator"
+        "mech-refabricator"
+            {
+                type: "SectorComplete",
+                preset: "atlas"
+            }
+        ]
+    },
+    difficulty: 4

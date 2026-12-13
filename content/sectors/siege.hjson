@@ -1,3 +1,12 @@
 
     sector: 25
     planet: erekir
+    research: {
+        parent: scarps
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "scarps"
+            }
+        ]
+    }

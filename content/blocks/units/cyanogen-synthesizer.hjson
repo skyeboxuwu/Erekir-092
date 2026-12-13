@@ -1,0 +1,14 @@
+  research: {
+  parent: "atmospheric-concentrator",
+  requirements: [
+    beryllium/2700
+    silicon/2300
+    carbide/450
+  ]
+    objectives: [
+      {
+        type: OnSector
+        preset: "scarps"
+      }
+    ]
+  }

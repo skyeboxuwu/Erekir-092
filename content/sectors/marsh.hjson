@@ -1,3 +1,12 @@
 
     sector: 38
     planet: erekir
+    research: {
+        parent: "basin",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "basin"
+            }
+        ]
+    }

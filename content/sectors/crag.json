@@ -1,0 +1,13 @@
+
+    sector: 75,
+    planet: "erekir",
+    research: {
+        parent: "aegis",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "aegis"
+            }
+        ]
+    },
+    difficulty: 3

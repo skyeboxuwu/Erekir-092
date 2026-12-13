@@ -1,0 +1,13 @@
+
+    sector: 66,
+    planet: "erekir",
+    research: {
+        parent: "crevice",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "crevice"
+            }
+        ]
+    },
+    difficulty: 6

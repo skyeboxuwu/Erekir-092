@@ -1,3 +1,12 @@
 
     sector: 12
     planet: erekir
+    research: {
+        parent: "karst",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "karst"
+            }
+        ]
+    }

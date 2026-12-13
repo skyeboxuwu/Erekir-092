@@ -1,0 +1,17 @@
+  research: {
+  parent: "prime-refabricator",
+  requirements: [
+    thorium/1000
+    silicon/7100
+    oxide/7100
+    carbide/300
+  ]
+  objectives: [
+      "constructor"
+      {
+        type: OnSector
+        preset: "scarps"
+      }
+    ]
+  }
+  hidden: false

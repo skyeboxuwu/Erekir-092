@@ -1,0 +1,17 @@
+
+    sector: 74,
+    planet: "erekir",
+    research: {
+        parent: "erekir092-crag",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "atlas"
+            }
+            {
+                type: "SectorComplete",
+                preset: "erekir092-crag"
+            }
+        ]
+    },
+    difficulty: 4

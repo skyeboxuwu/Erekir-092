@@ -1,4 +1,13 @@
 
     sector: 37
     planet: erekir
+    research: {
+        parent: "marsh",
+        objectives: [
+            {
+                type: "SectorComplete",
+                preset: "marsh"
+            }
+        ]
+    }
 
